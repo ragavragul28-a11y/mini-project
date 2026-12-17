@@ -34,4 +34,4 @@ Re-test letter tests 4, 5, 6, 7 and 12, then record:
 4. `streamlit run app.py`
 
 ## Live App Link
-Not deployed yet. Add your Streamlit Community Cloud URL here.
+https://your-app-name.streamlit.app
